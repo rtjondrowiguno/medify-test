@@ -53,6 +53,10 @@
                     })
                     array_temp.push(harga_jual)
                     array_temp.push(item.supplier)
+                    array_temp.push(item.supplier)
+
+                    var foto = `<img src="storage/` + item.foto + `" alt="` + item.nama + `" width="100">`
+                    array_temp.push(foto)
                     array_temp.push(html)
 
 
